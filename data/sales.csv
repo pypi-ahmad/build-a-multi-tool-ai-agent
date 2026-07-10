@@ -1,0 +1,26 @@
+quantity,unit_price,discount_percent,product_category,region,payment_method
+1,119.91,0,Clothing,East,Credit Card
+1,162.84,20,Books,South,Debit Card
+3,6.27,0,Clothing,South,Bank Transfer
+2,162.13,0,Clothing,East,PayPal
+2,141.14,20,Sports,West,Bank Transfer
+2,71.35,0,Sports,West,Credit Card
+1,35.32,20,Home & Garden,East,Debit Card
+5,191.66,0,Books,South,PayPal
+1,70.64,5,Clothing,South,Credit Card
+5,23.09,0,Home & Garden,West,Debit Card
+4,23.86,5,Electronics,North,PayPal
+1,170.26,15,Clothing,North,PayPal
+1,122.73,20,Electronics,North,Debit Card
+1,162.39,0,Home & Garden,South,PayPal
+2,147.3,0,Sports,South,Credit Card
+2,109.56,0,Home & Garden,West,Debit Card
+5,194.76,0,Electronics,North,Bank Transfer
+5,78.81,0,Clothing,West,Credit Card
+1,112.65,15,Books,West,Credit Card
+5,166.73,0,Home & Garden,West,Debit Card
+2,125.61,15,Clothing,East,Debit Card
+5,173.03,15,Sports,North,PayPal
+4,117.58,15,Sports,North,Credit Card
+2,142.39,0,Sports,East,PayPal
+4,13.94,10,Clothing,East,Credit Card
